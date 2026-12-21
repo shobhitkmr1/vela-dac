@@ -20,7 +20,7 @@ maolan-asio = "0.0.1"
 midir = "0.10"
 rfd = { version = "0.15", default-features = false }
 symphonia = { version = "0.5", features = ["mp3", "aac", "isomp4", "alac"] }
-ringbuf = "0.4"
+ringbuf = "0.6"
 winreg = "0.56"
 windows-core = "0.62"
 windows = { version = "0.62", features = [
