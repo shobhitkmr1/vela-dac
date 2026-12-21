@@ -1,0 +1,68 @@
+name: Bug Report
+description: Report a playback, DSP, UI, or Audiocular Spark issue in Vela
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a bug! Please include audio hardware and mode details so we can reproduce it.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Vela version
+      placeholder: e.g. 0.5.1 (portable or NSIS installer)
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: input
+    id: dac
+    attributes:
+      label: Audio endpoint / DAC
+      placeholder: e.g. Audiocular Spark (USB), Realtek Speakers, ASIO driver name
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Output mode
+      options:
+        - WASAPI Shared
+        - WASAPI Exclusive
+        - ASIO
+        - System-wide DSP (Equalizer APO / Spark)
+        - Browser preview
+    validations:
+      required: true
+  - type: input
+    id: eq_apo
+    attributes:
+      label: Equalizer APO & VelaDynamics050.dll status (if applicable)
+      placeholder: e.g. Equalizer APO 1.4.2, DLL installed in VSTPlugins
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Vela and select...
+        2. Switch mode / enable...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or additional context
+      description: Paste any error banner text, sample rate/bit depth, or buffer info.

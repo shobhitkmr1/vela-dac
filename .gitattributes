@@ -1,0 +1,17 @@
+# Default line-ending normalization
+* text=auto eol=lf
+
+# Windows batch scripts require CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary files
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.dll binary
+*.exe binary
+*.zip binary
+*.wav binary

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Vela",
+  "version": "0.5.1",
+  "identifier": "audio.vela.dac",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{
+      "title": "Vela — DAC Control",
+      "width": 1280,
+      "height": 860,
+      "minWidth": 940,
+      "minHeight": 680,
+      "center": true,
+      "theme": "Dark",
+      "backgroundColor": "#101214"
+    }],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": { "target/VelaDynamics050.dll": "VelaDynamics050.dll", "../LICENSE": "LICENSE", "../THIRD-PARTY.txt": "THIRD-PARTY.txt" },
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "windows": { "nsis": { "installMode": "currentUser" } }
+  }
+}

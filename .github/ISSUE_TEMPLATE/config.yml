@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation & User Guide
+    url: https://github.com/shobhitkmr1/vela-dac/blob/main/docs/USER_GUIDE.md
+    about: Read listening instructions, Sound Studio, Spatial modes, and control scopes.
+  - name: Security Vulnerability Reporting
+    url: https://github.com/shobhitkmr1/vela-dac/blob/main/SECURITY.md
+    about: Report security issues privately instead of opening a public issue.
